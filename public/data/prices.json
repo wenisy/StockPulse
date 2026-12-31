@@ -1,47 +1,47 @@
 {
   "HKD": {
-    "price": 0.1275533,
+    "price": 0.1275063,
     "name": "HKD-USD",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "CNY": {
-    "price": 0.15005553,
+    "price": 0.14993627,
     "name": "CNY-USD",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "ORCL": {
-    "price": 115.26,
+    "price": 113.42,
     "name": "Oracle Corporation",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "IBM": {
-    "price": 284.51,
+    "price": 285.59,
     "name": "International Business Machines Corporation",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "JPM": {
-    "price": 311.19,
+    "price": 308.22,
     "name": "JPMorgan Chase & Co.",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "JNJ": {
-    "price": 259.8,
+    "price": 257.93,
     "name": "Johnson & Johnson",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "WMT": {
-    "price": 124.61,
+    "price": 123.3,
     "name": "Walmart Inc.",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "INTC": {
-    "price": 57.5,
+    "price": 56.57,
     "name": "Intel Corporation",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   "CSCO": {
-    "price": 134.95,
+    "price": 137.38,
     "name": "Cisco Systems Inc.",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   }
 }

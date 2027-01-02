@@ -2,46 +2,46 @@
   "HKD": {
     "price": 0.12750061,
     "name": "HKD-USD",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "CNY": {
-    "price": 0.15002851,
+    "price": 0.15027876,
     "name": "CNY-USD",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "ORCL": {
     "price": 111.04,
     "name": "Oracle Corporation",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "IBM": {
     "price": 279.22,
     "name": "International Business Machines Corporation",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "JPM": {
     "price": 305.29,
     "name": "JPMorgan Chase & Co.",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "JNJ": {
     "price": 257.09,
     "name": "Johnson & Johnson",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "WMT": {
     "price": 123.21,
     "name": "Walmart Inc.",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "INTC": {
     "price": 55.52,
     "name": "Intel Corporation",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "CSCO": {
     "price": 134.31,
     "name": "Cisco Systems Inc.",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   }
 }
